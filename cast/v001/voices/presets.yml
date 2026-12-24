@@ -1,0 +1,49 @@
+version: v001
+language: zh-CN
+lexicon: lexicon.tsv
+# 试听通过后按实际设置填写。保留各工具使用的参数单位。
+voices:
+  PROF:
+    approval: PENDING
+    engine: null
+    engine_version: null
+    voice_id: null
+    rate: null
+    pitch: null
+    volume: null
+    style: null
+    reference: null
+    usage_scope: null
+  XH:
+    approval: PENDING
+    engine: null
+    engine_version: null
+    voice_id: null
+    rate: null
+    pitch: null
+    volume: null
+    style: null
+    reference: null
+    usage_scope: null
+  SZ:
+    approval: PENDING
+    engine: null
+    engine_version: null
+    voice_id: null
+    rate: null
+    pitch: null
+    volume: null
+    style: null
+    reference: null
+    usage_scope: null
+  KK:
+    approval: PENDING
+    engine: null
+    engine_version: null
+    voice_id: null
+    rate: null
+    pitch: null
+    volume: null
+    style: null
+    reference: null
+    usage_scope: null

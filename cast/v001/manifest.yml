@@ -1,0 +1,23 @@
+version: v001
+# 仅登记仓库内真实存在、已审核的素材。文件路径相对本清单。
+# 每项使用 id、path、sha256、rights 和 approval 字段。
+# 例如：id 为 XH.front，path 为 characters/XH/front.png。
+# 核验完成后再将对应条目的 approval 标为 APPROVED。
+files: []
+
+# 下列路径仅用于准备上传，不代表文件已经存在。
+planned:
+  PROF:
+    image: characters/PROF/front.png
+    voice: voices/PROF/reference.wav
+  XH:
+    image: characters/XH/front.png
+    voice: voices/XH/reference.wav
+  SZ:
+    image: characters/SZ/icon.png
+    voice: voices/SZ/reference.wav
+  KK:
+    image: characters/KK/icon.png
+    voice: voices/KK/reference.wav
+  style:
+    study: style/study.png
