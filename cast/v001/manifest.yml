@@ -1,17 +1,24 @@
 version: v001
-# 仅登记仓库内真实存在、已审核的素材。文件路径相对本清单。
-# 每项使用 id、path、sha256、rights 和 approval 字段。
-# 例如：id 为 XH.front，path 为 characters/XH/front.png。
-# 核验完成后再将对应条目的 approval 标为 APPROVED。
-files: []
+# 以下文件已通过角色定版，路径相对于本清单。
+files:
+  - id: PROF.front
+    path: characters/PROF/front.png
+    sha256: e7fbe13eb957e421069bf63fbe95daeb9c668fd991f498bba2d199bdc70b33d4
+    bytes: 1805327
+    rights: "已获授权上传至本库供制作使用，不声明其他授权"
+    approval: APPROVED
+  - id: XH.front
+    path: characters/XH/front.png
+    sha256: a611da1a8e982b0e9a65cd4456dfab77488536e7e23d9292b46083beefbdd073
+    bytes: 1230842
+    rights: "已获授权上传至本库供制作使用，不声明其他授权"
+    approval: APPROVED
 
-# 下列路径仅用于准备上传，不代表文件已经存在。
+# 以下为预留路径，尚无正式素材。
 planned:
   PROF:
-    image: characters/PROF/front.png
     voice: voices/PROF/reference.wav
   XH:
-    image: characters/XH/front.png
     voice: voices/XH/reference.wav
   SZ:
     image: characters/SZ/icon.png
